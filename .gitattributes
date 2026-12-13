@@ -4,4 +4,7 @@
 *.cs linguist-vendored=false
 *.java linguist-vendored=false
 *.py linguist-vendored=false
+*.rs linguist-vendored=false
 *.sql linguist-vendored=false
+*.ts linguist-vendored=false
+*.tsx linguist-vendored=false
